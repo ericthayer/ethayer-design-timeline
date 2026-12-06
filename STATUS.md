@@ -1,20 +1,21 @@
 ---
 state: active
-updated: 2026-11-19
+updated: 2026-12-06
 updatedBy: claude
 ---
 
 ## Left off
 
 - **Active feature: [spec 007, Launch](specs/007-launch/spec.md).** The owner approved CP7a on 2026-11-07 with the default answers to LQ1–LQ5.
-- The site is live on `work.ethayer.design` (T602, T603). Production is on `6db2435` (latest tag `v1.5.2`). No PRs are open.
+- The site is live on `work.ethayer.design` (T602, T603). Production is on `d214e29` (latest tag `v1.6.1`), which includes the refined Swiss artwork (#33) and the approved Swiss overview homepage (#34).
+- Open PRs: #28 (T609, the CP7b deploy preview, built 2026-11-19 before #33 and #34, so it needs `main` merged in before review) and #32 (spec 008, homepage v15, draft for CP8a).
 - Done for launch: drafts hidden, static `/resume`, the 404 page and cache headers (T604–T606), the rollback runbook (T611), the production `curl` list (T613), and Lighthouse on production (T614: Performance 99–100 on all four routes, CLS 0; the skip-link fix shipped in #26).
 - T607 decided 2026-11-08 (owner): the five large cards keep placeholders at launch, and real media comes through `/admin` once the CMS works. The Swiss share is accepted at about 33 %.
 - Merged earlier: specs 001–003 and 006, spec 004 `content-json`, `admin-auth`, `github-publish`, and `edit-layer` through T395 (#17), and the Ask pure core and draft content (#18, #19). Releases are tag-on-merge (`.github/workflows/release.yml`).
 
 ## Next step
 
-- T609 (Claude): open the deploy-preview PR for CP7b and report drafts, `/resume`, the 404 page, and the wall at 390, 1280, and 1920 px.
+- T609 (Claude): refresh PR #28 against current `main`, re-run the checks at 390, 1280, and 1920 px, and hand it to the owner for CP7b.
 - T608 is deferred (owner, 2026-11-19) until a new portrait image is ready. The footer keeps the placeholder portrait until then.
 
 ## Blockers
@@ -24,7 +25,9 @@ updatedBy: claude
 
 ## Waiting on
 
-- Owner, for launch: T610 (uptime monitor and failed-deploy email) and T615 (device, VoiceOver, and link-preview checks). Then CP7b and CP7c.
+- Owner, for launch: CP7b on PR #28, T610 (uptime monitor and failed-deploy email) and T615 (device, VoiceOver, and link-preview checks). Then T616 (Claude) and CP7c.
+- Owner, for spec 008 (PR #32): CP8a and DQ1–DQ4 (Career art, copy strings, the new checkpoint, art bleed). The owner makes the banner and hero art by hand.
+- Deferred by the owner (2026-12-06): refining the Experience and Projects walls comes after launch.
 
 ## Open decisions
 
